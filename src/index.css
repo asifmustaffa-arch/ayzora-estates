@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Brand Palette: Forest Green, Ivory, Charcoal, Subtle Gold */
+  --color-forest-950: #11261B;
+  --color-forest-900: #1B3B2B;
+  --color-forest-800: #254D39;
+  --color-forest-700: #33624A;
+  --color-forest-100: #EBF2EE;
+  --color-forest-50: #F4F8F5;
+
+  --color-ivory: #FAF8F3;
+  --color-ivory-deep: #F2ECE0;
+  --color-ivory-border: #E3DCCD;
+
+  --color-charcoal: #1F2421;
+  --color-charcoal-soft: #4A524D;
+  --color-charcoal-muted: #6E7671;
+
+  --color-gold-600: #9C7834;
+  --color-gold-500: #B8934A;
+  --color-gold-400: #D4B475;
+  --color-gold-100: #F6EFE0;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Subtle architectural grid & topographic CSS backgrounds for placeholder media */
+.media-pattern-plots {
+  background-color: #1B3B2B;
+  background-image:
+    radial-gradient(circle at 80% 20%, rgba(184, 147, 74, 0.24), transparent 45%),
+    linear-gradient(to right, rgba(250, 248, 243, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(250, 248, 243, 0.07) 1px, transparent 1px);
+  background-size: 100% 100%, 28px 28px, 28px 28px;
+}
+
+.media-pattern-agriculture {
+  background-color: #214230;
+  background-image:
+    radial-gradient(circle at 20% 80%, rgba(212, 180, 117, 0.22), transparent 50%),
+    repeating-linear-gradient(
+      -25deg,
+      rgba(250, 248, 243, 0.04) 0px,
+      rgba(250, 248, 243, 0.04) 2px,
+      transparent 2px,
+      transparent 16px
+    );
+}
+
+.media-pattern-houses {
+  background-color: #252B27;
+  background-image:
+    radial-gradient(circle at 85% 18%, rgba(184, 147, 74, 0.28), transparent 48%),
+    linear-gradient(135deg, rgba(27, 59, 43, 0.65) 0%, rgba(31, 36, 33, 0.9) 100%);
+}
+
