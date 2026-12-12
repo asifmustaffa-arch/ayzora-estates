@@ -48,6 +48,16 @@ export function PublicSeo() {
     setMeta('property', 'og:description', description);
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
+    if (page) {
+      const canonicalUrl = "https://ayzora-real-estate.ayzoraestates.workers.dev" + route;
+      document.head.querySelectorAll("link[rel=canonical]").forEach(el => el.remove());
+      const canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      canonical.href = canonicalUrl;
+      document.head.appendChild(canonical);
+      restore.push(() => canonical.remove());
+      setMeta("property", "og:url", canonicalUrl);
+    }
     if (!page) setMeta('name', 'robots', 'noindex, follow');
     if (route === '/') {
       const schema = document.createElement('script');

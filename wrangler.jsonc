@@ -7,7 +7,24 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api",
+      "/api/*",
+      "/",
+      "/buy-property",
+      "/buy-property/*",
+      "/sell-property",
+      "/sell-property/*",
+      "/about",
+      "/about/*",
+      "/contact",
+      "/contact/*",
+      "/privacy-policy",
+      "/privacy-policy/*",
+      "/admin",
+      "/admin/*"
+    ],
+    "binding": "ASSETS"
   },
   "d1_databases": [
     {

@@ -4,6 +4,7 @@ import type { D1Database } from '@cloudflare/workers-types';
 
 export type Bindings = {
   DB: D1Database;
+  ASSETS: Fetcher;
   ADMIN_PASSWORD_HASH: string;
   ADMIN_SESSION_SECRET: string;
 };
