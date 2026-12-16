@@ -1,0 +1,6 @@
+https://ayzora-real-estate.ayzoraestates.workers.dev/
+https://ayzora-real-estate.ayzoraestates.workers.dev/buy-property
+https://ayzora-real-estate.ayzoraestates.workers.dev/sell-property
+https://ayzora-real-estate.ayzoraestates.workers.dev/about
+https://ayzora-real-estate.ayzoraestates.workers.dev/contact
+https://ayzora-real-estate.ayzoraestates.workers.dev/privacy-policy

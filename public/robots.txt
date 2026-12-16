@@ -1,6 +1,8 @@
 User-agent: *
 Disallow: /admin
 Disallow: /api/
+Allow: /api/settings$
 Allow: /
 
 Sitemap: https://ayzora-real-estate.ayzoraestates.workers.dev/sitemap.xml
+Sitemap: https://ayzora-real-estate.ayzoraestates.workers.dev/sitemap.txt
